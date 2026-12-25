@@ -1,26 +1,31 @@
-<<<<<<< HEAD
-# cybersecurity-home-lab
-Network Vulnerability Assessment Using Kali Linux and Metasploitable 2
-=======
 # Cybersecurity Home Lab
+
+**Network Vulnerability Assessment Using Kali Linux and Metasploitable 2**
 
 ## Overview
 
 A practical cybersecurity learning environment built using VirtualBox, Kali Linux, and Metasploitable 2.
 
+This repository documents hands-on cybersecurity exercises, network vulnerability assessments, tools, configurations, and findings performed inside an isolated virtual lab.
+
 ## Host Environment
 
-- Host OS: Kali Linux
-- RAM: 4 GB
-- CPU: 2 cores
-- Hypervisor: Oracle VirtualBox
+- **Host OS:** Kali Linux
+- **RAM:** 4 GB
+- **CPU:** 2 cores
+- **Hypervisor:** Oracle VirtualBox
 
+### Virtual Machines
 
-### Metasploitable 2
-- Role: Vulnerable target
-- RAM: 512 MB
-- CPU: 1 core
-- Network: Host-only
+#### Kali Linux
+- **Role:** Attacker machine
+- **Purpose:** Security testing and vulnerability assessment
+
+#### Metasploitable 2
+- **Role:** Vulnerable target machine
+- **RAM:** 512 MB
+- **CPU:** 1 core
+- **Network:** Host-only
 
 ## Tools
 
@@ -42,6 +47,8 @@ A practical cybersecurity learning environment built using VirtualBox, Kali Linu
 
 All penetration-testing activities are conducted against intentionally vulnerable systems inside an isolated virtual lab.
 
+The lab is intended for educational purposes only.
+
 ## Learning Objectives
 
 - Understand networking fundamentals.
@@ -49,4 +56,3 @@ All penetration-testing activities are conducted against intentionally vulnerabl
 - Practice vulnerability identification.
 - Understand penetration-testing methodologies.
 - Document findings and remediation.
->>>>>>> c033849 (Initial home lab documentation)
